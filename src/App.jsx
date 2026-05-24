@@ -238,11 +238,13 @@ function Navbar() {
       >
         <div className="mx-auto flex h-18 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
           <a href="#" className="group flex items-center gap-3">
-            <span className="grid h-10 w-10 place-items-center rounded-2xl border border-white/10 bg-gradient-to-br from-[#9BDDC1] to-[#A9CCE3] shadow-[0_18px_40px_rgba(155,221,193,0.15)] transition duration-300 group-hover:scale-105 text-[#1d2d3d]">
-              <BookOpen size={18} strokeWidth={2.6} />
-            </span>
+            <img
+              src="/logo.png"
+              alt="Englifie logo"
+              className="h-10 w-10 rounded-2xl object-contain transition duration-300 group-hover:scale-105"
+            />
             <span className="text-lg font-black tracking-tight text-white">
-              Pamu<GradientText>sify</GradientText>
+              Englif<GradientText>ie</GradientText>
             </span>
           </a>
 
@@ -618,7 +620,7 @@ function Hero() {
           </h1>
 
           <p className="hero-copy mt-7 max-w-xl text-base leading-8 text-white/56 sm:text-lg">
-            Pamusify connects students, teachers, and parents in one polished
+            Englifie connects students, teachers, and parents in one polished
             platform — daily lessons, gamified vocabulary, pronunciation
             practice, progress analytics, and school-ready dashboards.
           </p>
@@ -1604,11 +1606,13 @@ function Footer() {
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-6">
           <div className="lg:col-span-2">
             <div className="mb-5 flex items-center gap-3">
-              <span className="grid h-10 w-10 place-items-center rounded-2xl bg-gradient-to-br from-[#9BDDC1] to-[#A9CCE3] text-[#1d2d3d]">
-                <BookOpen size={18} />
-              </span>
+              <img
+                src="/logo.png"
+                alt="Englifie logo"
+                className="h-10 w-10 rounded-2xl object-contain"
+              />
               <span className="text-lg font-black text-white">
-                Pamu<GradientText>sify</GradientText>
+                Englif<GradientText>ie</GradientText>
               </span>
             </div>
             <p className="max-w-sm text-sm leading-7 text-white/38">
@@ -1630,7 +1634,13 @@ function Footer() {
                 <MapPin size={13} /> Tashkent, Uzbekistan
               </p>
               <p className="flex items-center gap-2">
-                <Mail size={13} /> hello@pamusify.uz
+                <Mail size={13} /> englifie@gmail.com
+              </p>
+              <p className="flex items-center gap-2">
+                <Mail size={13} /> englifiecareer@gmail.com
+              </p>
+              <p className="flex items-center gap-2">
+                <Send size={13} /> @oybekfattakhov07
               </p>
             </div>
           </div>
@@ -1657,7 +1667,7 @@ function Footer() {
         </div>
 
         <div className="mt-14 flex flex-col gap-4 border-t border-white/8 pt-8 text-xs font-semibold text-white/28 sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} Pamusify. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Englifie. All rights reserved.</p>
           <p className="flex items-center gap-2">
             <span className="h-2 w-2 rounded-full bg-emerald-300 shadow-[0_0_16px_rgba(110,231,183,0.8)]" />{" "}
             All systems operational
