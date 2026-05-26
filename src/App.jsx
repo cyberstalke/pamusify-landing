@@ -1631,7 +1631,7 @@ function Footer() {
             </div>
             <div className="mt-5 space-y-2 text-xs font-semibold text-white/28">
               <p className="flex items-center gap-2">
-                <MapPin size={13} /> Tashkent, Uzbekistan
+                <MapPin size={13} /> Seoul, Korea
               </p>
               <p className="flex items-center gap-2">
                 <Mail size={13} /> englifie@gmail.com
